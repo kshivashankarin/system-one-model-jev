@@ -7,7 +7,9 @@ authors = [
     { name = "Shiva Shankar K", email = "shivashankark.ext@calibo.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "dotenv>=0.9.9",
+]
 
 [project.scripts]
 system-one-model-jev = "system_one_model_jev:main"
